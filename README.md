@@ -1,2 +1,59 @@
-# lecturelift-ai-study-guide
-AI-powered study guide platform that transforms lecture transcripts into summaries, flashcards, key concepts, and grounded Q&amp;A.
+# LectureLift
+
+AI-powered study guide platform that transforms lecture transcripts into summaries, flashcards, key concepts, semantic study sections, and grounded Q&A.
+
+## Problem
+
+Students often spend hours rewatching lectures and manually creating notes. Important concepts can be difficult to find, and long transcripts are not optimized for learning.
+
+## Solution
+
+LectureLift converts lecture transcripts into structured learning materials that help students study more efficiently.
+
+Users can:
+
+- Generate study guides
+- Create flashcards
+- Identify key concepts
+- Ask questions about lecture content
+- Review AI-generated lecture sections
+- Learn from source-grounded answers
+
+## Key Features
+
+- Transcript ingestion from YouTube lectures
+- AI-generated summaries
+- Flashcard generation
+- Semantic lecture sectioning
+- Grounded Q&A system
+- Transcript fallback handling
+- Multi-layer caching
+- Student-focused UX
+
+## Technical Highlights
+
+- Built using Python and Flask
+- Implemented transcript retrieval workflows
+- Added caching for performance and reliability
+- Designed fallback mechanisms for transcript failures
+- Improved production reliability through debugging and deployment testing
+- Created a grounded retrieval workflow to reduce hallucinations
+
+## What I Learned
+
+This project strengthened my understanding of:
+
+- AI-powered applications
+- API integrations
+- Prompt engineering
+- Debugging production systems
+- Application deployment
+- Product design and user experience
+
+## Future Improvements
+
+- User accounts
+- Saved study sessions
+- PDF export
+- Quiz generation
+- Enhanced analytics
