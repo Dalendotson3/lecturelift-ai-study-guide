@@ -18,15 +18,20 @@ AI-powered study guide platform that transforms lecture transcripts into summari
 
 ### AI Generated Outline
 
-![AI Generated Outline](LectureLift3.png)
+![Outline](LectureLift3.png)
+
+### Quick Summary
+
+![Quick Summary](LectureLift4.png)
 
 ### Flashcards
 
-![Flashcards](LectureLift4.png)
+![Flashcards](LectureLift5.png)
 
 ### Learning Coach (Q&A)
 
-![Learning Coach](LectureLift5.png)
+![Learning Coach](LectureLift6.png)
+
 
 
 ## Problem
