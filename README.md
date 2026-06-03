@@ -6,6 +6,29 @@ AI-powered study guide platform that transforms lecture transcripts into summari
 
 🌐 https://lecturelift.org
 
+## Screenshots
+
+### Homepage
+
+![Homepage](LectureLift1.png)
+
+### Study Guide Generation
+
+![Study Guide](LectureLift2.png)
+
+### Key Concepts
+
+![Key Concepts](LectureLift3.png)
+
+### Flashcards
+
+![Flashcards](LectureLift4.png)
+
+### Learning Coach (Q&A)
+
+![Learning Coach](LectureLift5.png)
+
+
 ## Problem
 
 Students often spend hours rewatching lectures and manually creating notes. Important concepts can be difficult to find, and long transcripts are not optimized for learning.
