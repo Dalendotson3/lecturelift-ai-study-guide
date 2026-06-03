@@ -16,9 +16,9 @@ AI-powered study guide platform that transforms lecture transcripts into summari
 
 ![Study Guide](LectureLift2.png)
 
-### Key Concepts
+### AI Generated Outline
 
-![Key Concepts](LectureLift3.png)
+![AI Generated Outline](LectureLift3.png)
 
 ### Flashcards
 
