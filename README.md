@@ -34,6 +34,41 @@ Users can:
 - Multi-layer caching
 - Student-focused UX
 
+## Tech Stack
+
+### Backend
+
+* Python
+* Flask
+
+### Database
+
+* PostgreSQL
+
+### AI
+
+* OpenAI GPT-5 Mini
+
+### Frontend
+
+* HTML
+* CSS
+* JavaScript
+
+### Infrastructure
+
+* Replit
+* GitHub
+
+### Engineering Concepts
+
+* API Integration
+* Caching
+* Fallback Logic
+* Semantic Search
+* Prompt Engineering
+
+
 ## Technical Highlights
 
 - Built using Python and Flask
