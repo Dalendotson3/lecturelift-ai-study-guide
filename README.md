@@ -22,7 +22,7 @@ AI-powered study guide platform that transforms lecture transcripts into summari
 
 ### Quick Summary
 
-![Quick Summary](LectureLift4.png)
+![Quick Summary](lectureLift4.png)
 
 ### Flashcards
 
