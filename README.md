@@ -39,6 +39,45 @@ Users can:
 - Improved production reliability through debugging and deployment testing
 - Created a grounded retrieval workflow to reduce hallucinations
 
+## Architecture Overview
+
+```text
+User
+ ↓
+Flask Application
+ ↓
+Transcript Retrieval Layer
+ ↓
+OpenAI Processing Layer
+ ↓
+PostgreSQL Cache
+ ↓
+Study Guide + Q&A Output
+```
+
+### System Components
+
+**Transcript Intelligence Agent**
+
+* Retrieves and processes lecture transcripts
+* Uses multiple transcript sources with fallback handling
+
+**Study Guide Agent**
+
+* Generates summaries, key concepts, flashcards, and study guides using OpenAI
+
+**Learning Coach Agent**
+
+* Powers grounded Q&A using transcript retrieval and AI synthesis
+
+### Reliability Features
+
+* Two-layer caching architecture (memory + PostgreSQL)
+* Transcript retrieval fallback workflow
+* AI response quality checks
+* Graceful degradation when services fail
+
+
 ## What I Learned
 
 This project strengthened my understanding of:
