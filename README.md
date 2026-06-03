@@ -2,6 +2,10 @@
 
 AI-powered study guide platform that transforms lecture transcripts into summaries, flashcards, key concepts, semantic study sections, and grounded Q&A.
 
+## Live Demo
+
+🌐 https://lecturelift.org
+
 ## Problem
 
 Students often spend hours rewatching lectures and manually creating notes. Important concepts can be difficult to find, and long transcripts are not optimized for learning.
